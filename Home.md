@@ -1,0 +1,44 @@
+SYNOPSIS:
+      top
+       dmesg [options]
+
+       dmesg --clear
+       dmesg --read-clear [options]
+       dmesg --console-level level
+       dmesg --console-on
+       dmesg --console-off
+DESCRIPTION         top
+       dmesg is used to examine or control the kernel ring buffer.
+
+       The default action is to display all messages from the kernel ring
+       buffer.
+options:
+              -f, --facility list
+              Restrict output to the given (comma-separated) list of
+              facilities.  For example:
+
+                     dmesg --facility=daemon
+
+              will print messages from system daemons only.  For all
+              supported facilities see the --help output.
+  -H, --human
+              Enable human-readable output.  See also --color, --reltime and
+              --nopager.
+ -k, --kernel
+              Print kernel messages.
+  -L, --color[=when]
+              Colorize the output.  The optional argument when can be auto,
+              never or always.  If the when argument is omitted, it defaults
+              to auto.  The colors can be disabled; for the current built-in
+              default see the --help output.  See also the COLORS section
+              below.
+
+       -l, --level list
+              Restrict output to the given (comma-separated) list of levels.
+              For example:
+
+                     dmesg --level=err,warn
+
+              will print error and warning messages only.  For all supported
+              levels see the --help output.
+
