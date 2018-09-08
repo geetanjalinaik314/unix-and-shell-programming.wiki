@@ -35,6 +35,7 @@ The dmesg command can be useful when system encounters any problem during its st
   -H, --human
               Enable human-readable output.  See also --color, --reltime and
               --nopager.
+
   -k, --kernel
               Print kernel messages.
 
