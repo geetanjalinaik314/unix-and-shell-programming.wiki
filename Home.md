@@ -8,10 +8,19 @@ SYNOPSIS:
        dmesg --console-on
        dmesg --console-off
 DESCRIPTION         top
-       dmesg is used to examine or control the kernel ring buffer.
+       dmesg is used to examine or control the kernel ring buffer.dmesg command also called as “driver message” or “display message” is used to examine the kernel ring buffer and print the message buffer of kernel. The output of this command contains the messages produced by the device drivers.
+
+Usage of dmesg :
+
+When the computer boots up, there are lot of messages(log) generated during the system start-up.
+So you can read all these messages by using dmesg command. The contents of kernel ring buffer are also stored in /var/log/dmesg file.
+
+The dmesg command can be useful when system encounters any problem during its start-up, so by reading the contents of dmesg command you can actually find out where the problem occurred(as there are many steps in system boot-up sequence).
 
        The default action is to display all messages from the kernel ring
        buffer.
+
+
 options:
               -f, --facility list
               Restrict output to the given (comma-separated) list of
