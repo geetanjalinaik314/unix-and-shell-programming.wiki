@@ -56,8 +56,10 @@ Colorize the output.  The optional argument when can be auto, never or always.  
 ***
 -l: --level list
  
-Restrict output to the given (comma-separated) list of levels. For example:  
-            dmesg --level=err,warn 
+Restrict output to the given (comma-separated) list of levels. For example:
+
+                     dmesg --level=err,warn
+
 will print error and warning messages only.
 
 ***
