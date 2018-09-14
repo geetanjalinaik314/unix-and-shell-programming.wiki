@@ -43,8 +43,12 @@ The dmesg command can be useful when system encounters any problem during its st
 
 ***
 
-  -k, --kernel
-              Print kernel messages.
+  -k, --kernel  
+Print kernel messages.
+
+ ![Screenshot -k](https://github.com/geetanjalinaik314/unix-and-shell-programming/blob/master/geetha2.JPG)
+
+***
 
   -L, --color[=when]
               Colorize the output.  The optional argument when can be auto,
