@@ -51,18 +51,12 @@ Print kernel messages.
 ***
 
   -L, --color[=when]
-              Colorize the output.  The optional argument when can be auto,
-              never or always.  If the when argument is omitted, it defaults
-              to auto.  The colors can be disabled; for the current built-in
-              default see the --help output.  See also the COLORS section
-              below.
+   Colorize the output.  The optional argument when can be auto, never or always.  If the when argument is omitted, it defaults to auto.  The colors can be disabled
 
-       -l, --level list
-              Restrict output to the given (comma-separated) list of levels.
-              For example:
+![Screenshot -L](https://github.com/geetanjalinaik314/unix-and-shell-programming/blob/master/geetha3.JPG)
 
-                     dmesg --level=err,warn
-
-              will print error and warning messages only.  For all supported
-              levels see the --help output.
-
+***
+ -l, --level list
+ Restrict output to the given (comma-separated) list of levels.
+ For example:  dmesg --level=err,warn 
+ will print error and warning messages only.
