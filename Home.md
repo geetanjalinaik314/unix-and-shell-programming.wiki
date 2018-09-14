@@ -32,9 +32,16 @@ The dmesg command can be useful when system encounters any problem during its st
 
               will print messages from system daemons only.  For all
               supported facilities see the --help output.
-  -H, --human
+
+***
+  
+-H, --human
               Enable human-readable output.  See also --color, --reltime and
               --nopager.
+
+ ![Screenshot -H](https://github.com/geetanjalinaik314/unix-and-shell-programming/blob/master/geetha1.JPG)
+
+***
 
   -k, --kernel
               Print kernel messages.
