@@ -50,7 +50,7 @@ Print kernel messages.
 -L: --color[=when]
    
 Colorize the output.  The optional argument when can be auto, never or always.  If the when argument is omitted, it defaults to auto.  The colors can be disabled
-
+![screenshot of  dmesg-L](https://github.com/geetanjalinaik314/unix-and-shell-programming/blob/master/dmesg%20-L.PNG)
 ![Screenshot -L](https://github.com/geetanjalinaik314/unix-and-shell-programming/blob/master/geetha3.JPG)
 
 ***
