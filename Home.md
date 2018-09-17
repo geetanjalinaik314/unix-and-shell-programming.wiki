@@ -31,7 +31,7 @@ Restrict output to the given (comma-separated) list of facilities.  For example:
 
                      dmesg --facility=daemon
 will print messages from system daemons only. 
-
+![dmesg -f](https://github.com/geetanjalinaik314/unix-and-shell-programming/blob/master/dmesg%20f.PNG)
 ***
   
 -H: --human
