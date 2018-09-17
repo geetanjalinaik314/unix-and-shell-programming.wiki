@@ -17,7 +17,7 @@
 ## **Usage of dmesg :**
 
 When the computer boots up, there are lot of messages(log) generated during the system start-up.
-So you can read all these messages by using dmesg command. The contents of kernel ring buffer are also stored in /var/log/dmesg file.
+So you can read all these messages by using dmesg command. 
 
 The dmesg command can be useful when system encounters any problem during its start-up, so by reading the contents of dmesg command you can actually find out where the problem occurred(as there are many steps in system boot-up sequence).
 
