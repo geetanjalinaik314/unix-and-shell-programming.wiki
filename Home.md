@@ -45,7 +45,7 @@ will print messages from system daemons only.
 
 ***
 
-**-k: --kernel  **
+****-k: --kernel  ****
 Print kernel messages.
 ![dmesg -k](https://github.com/geetanjalinaik314/unix-and-shell-programming/blob/master/dmesg%20-k%20new.PNG)
 
